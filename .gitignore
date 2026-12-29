@@ -1,0 +1,15 @@
+# dependências
+node_modules/
+
+# build
+dist/
+.vite/
+
+# ambiente e logs
+.env
+.env.*
+*.log
+
+# sistema
+.DS_Store
+Thumbs.db
